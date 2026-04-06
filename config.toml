@@ -1,0 +1,2 @@
+fastapi_url = "http://localhost:8000"
+ai_model = "claude-3.5-sonnet"
